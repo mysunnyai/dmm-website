@@ -999,18 +999,24 @@
   <section id="sunny" style="background:#000; padding: 120px 24px; overflow:hidden;">
     <div style="max-width:860px; margin:0 auto; text-align:center; color:white; display:flex; flex-direction:column; align-items:center;">
 
-      <!-- A Drive More Media Company — subtle pill, robot emoji -->
-      <div class="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium mb-8" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); box-shadow:0 0 16px rgba(255,255,255,0.09), 0 0 36px rgba(255,255,255,0.03);">
+      <!-- A Drive More Media Company — plain label, robot emoji -->
+      <div class="inline-flex items-center gap-2 text-sm font-medium mb-6">
         <span style="font-size:16px;">🤖</span>
-        <span style="color:rgba(255,255,255,0.85);">A Drive More Media Company</span>
+        <span style="color:rgba(255,255,255,0.55);">A Drive More Media Company</span>
       </div>
 
       <!-- Meet Sunny AI — magnetize sparkle wrapper -->
       <div id="sunny-magnet" style="position:relative; display:inline-block;">
-        <a id="sunny-cta" href="https://gear5.ai" target="_blank" class="font-extrabold" style="font-size:clamp(44px,6vw,80px); color:white; text-decoration:none; letter-spacing:-2px; line-height:1.05; position:relative; z-index:20; display:inline-flex; align-items:center; gap:16px; transition:opacity 0.2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
-          Meet Sunny <span style="font-size:clamp(28px,4vw,52px); font-weight:300; opacity:0.5;">→</span>
+        <style>
+          #sunny-cta { display:inline-flex; align-items:center; gap:14px; padding:14px 34px; border-radius:9999px; border:1px solid rgba(255,255,255,0.28); color:#fff; text-decoration:none; font-size:clamp(28px,3.4vw,44px); font-weight:700; letter-spacing:-1px; line-height:1.2; white-space:nowrap; position:relative; z-index:20; cursor:pointer; transition:background 0.25s, color 0.25s, border-color 0.25s; }
+          #sunny-cta .sunny-arrow { display:inline-flex; opacity:0.6; transition:transform 0.25s, opacity 0.25s; }
+          #sunny-cta:hover, #sunny-cta:focus-visible { background:rgba(255,255,255,0.05); border-color:rgba(255,255,255,0.75); }
+          #sunny-cta:hover .sunny-arrow, #sunny-cta:focus-visible .sunny-arrow { opacity:1; transform:translateX(4px); }
+        </style>
+        <a id="sunny-cta" href="https://gear5.ai" target="_blank" >
+          Meet Sunny <span class="sunny-arrow" aria-hidden="true"><svg width="0.6em" height="0.6em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
         </a>
-        <p style="font-size:clamp(16px,1.8vw,22px); font-weight:500; color:rgba(255,255,255,0.55); letter-spacing:-0.3px; margin-top:10px; position:relative; z-index:20;">Our Hardest Working Employee at Gear5 AI</p>
+        <p style="font-size:clamp(16px,1.8vw,22px); font-weight:500; color:rgba(255,255,255,0.55); letter-spacing:-0.3px; margin-top:18px; position:relative; z-index:20;">Our Hardest Working Employee at Gear5 AI</p>
         <!-- Magnetize sparkles — subtle, float + attract on hover -->
         <span class="mag-spark" style="position:absolute;top:50%;left:50%;width:2.5px;height:2.5px;border-radius:50%;background:#fff;pointer-events:none;box-shadow:0 0 4px #fff,0 0 8px rgba(160,180,255,0.8);opacity:0.5;transition:opacity 0.35s;"></span>
         <span class="mag-spark" style="position:absolute;top:50%;left:50%;width:3px;height:3px;border-radius:50%;background:#fff;pointer-events:none;box-shadow:0 0 4px #fff,0 0 8px rgba(160,180,255,0.8);opacity:0.45;transition:opacity 0.35s;"></span>
@@ -1048,7 +1054,7 @@
       <!-- Powered by Gear5 AI -->
       <a href="https://gear5.ai" target="_blank" style="display:inline-flex; align-items:center; gap:8px; margin-top:24px; text-decoration:none; opacity:0.55; transition:opacity 0.2s; position:relative; z-index:10;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.55'">
         <span style="font-size:11px; font-weight:600; color:rgba(255,255,255,0.7); letter-spacing:0.5px; text-transform:uppercase; white-space:nowrap;">Powered by</span>
-        <img src="gear5-logo.png" alt="Gear5 AI" style="height:32px; width:auto; display:block;" />
+        <img src="gear5-ai-logo.png" alt="Gear5 AI" style="height:32px; width:auto; display:block;" />
       </a>
     </div>
   </section>
