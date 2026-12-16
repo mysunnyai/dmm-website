@@ -493,8 +493,8 @@
     body { overflow-x: hidden; max-width: 100%; position: relative; }
     section { overflow-x: hidden; }
 
-    /* ── Hide DMM App Login everywhere on mobile (can't log in on phone) ── */
-    a[href*="app.drivemoremedia"] { display: none !important; }
+    /* ── Hide Gear5 App Login everywhere on mobile (can't log in on phone) ── */
+    a[href*="login.gear5app"] { display: none !important; }
 
     /* ── Fix: allow vertical scroll when thumb touches a glow card ── */
     [data-glow] { touch-action: pan-y !important; }
@@ -514,7 +514,7 @@
   /* Slightly larger phones / small tablets */
   @media (max-width: 480px) {
     #main-nav .flex.items-center.justify-end { gap: 8px !important; }
-    #main-nav a[href*="app.drivemoremedia"] { display: none !important; } /* hide DMM app login on very small screens */
+    #main-nav a[href*="login.gear5app"] { display: none !important; } /* hide Gear5 app login on very small screens */
     #main-nav a[href*="karlbrussolo"] { padding: 8px 14px !important; font-size: 12px !important; }
 
     #about-card { padding: 24px 18px !important; }
@@ -650,7 +650,7 @@
       <a href="https://mysunnyai.com" target="_blank" class="hover:text-black transition">Sunny AI</a>
     </div>
     <div class="flex items-center justify-end gap-3" style="white-space:nowrap;">
-      <a href="https://app.drivemoremedia.com" target="_blank" rel="noopener noreferrer" class="text-sm px-5 py-2.5 rounded-full font-medium transition" style="background:#3d7f5b; color:#fff; white-space:nowrap; box-shadow: 0 0 12px rgba(61,127,91,0.45), 0 0 24px rgba(61,127,91,0.2);" onmouseenter="this.style.boxShadow='0 0 18px rgba(61,127,91,0.7), 0 0 36px rgba(61,127,91,0.35)'" onmouseleave="this.style.boxShadow='0 0 12px rgba(61,127,91,0.45), 0 0 24px rgba(61,127,91,0.2)'">DMM App Login</a>
+      <a href="https://login.gear5app.com" target="_blank" rel="noopener noreferrer" class="text-sm px-5 py-2.5 rounded-full font-medium transition" style="background:#3d7f5b; color:#fff; white-space:nowrap; box-shadow: 0 0 12px rgba(61,127,91,0.45), 0 0 24px rgba(61,127,91,0.2);" onmouseenter="this.style.boxShadow='0 0 18px rgba(61,127,91,0.7), 0 0 36px rgba(61,127,91,0.35)'" onmouseleave="this.style.boxShadow='0 0 12px rgba(61,127,91,0.45), 0 0 24px rgba(61,127,91,0.2)'">Gear5 App Login</a>
       <a href="booking.html" class="bg-black text-white text-sm px-5 py-2.5 rounded-full hover:bg-gray-800 transition font-medium" style="white-space:nowrap;">Book a Call</a>
     </div>
   </nav>
@@ -956,7 +956,7 @@
         </div>
         <!-- DMM App mini button -->
         <div style="margin-top:16px;">
-          <a href="https://app.drivemoremedia.com" target="_blank" rel="noopener noreferrer" style="display:inline-block; font-size:12px; font-weight:600; color:rgba(255,255,255,0.55); letter-spacing:0.06em; text-decoration:none; border:1px solid rgba(255,255,255,0.2); border-radius:9999px; padding:7px 20px; box-shadow:0 0 10px rgba(255,255,255,0.08), 0 0 20px rgba(255,255,255,0.04); transition:color 0.2s, border-color 0.2s, box-shadow 0.2s;" onmouseenter="this.style.color='rgba(255,255,255,0.85)';this.style.borderColor='rgba(255,255,255,0.4)';this.style.boxShadow='0 0 14px rgba(255,255,255,0.15), 0 0 28px rgba(255,255,255,0.07)'" onmouseleave="this.style.color='rgba(255,255,255,0.55)';this.style.borderColor='rgba(255,255,255,0.2)';this.style.boxShadow='0 0 10px rgba(255,255,255,0.08), 0 0 20px rgba(255,255,255,0.04)'">DMM App Login</a>
+          <a href="https://login.gear5app.com" target="_blank" rel="noopener noreferrer" style="display:inline-block; font-size:12px; font-weight:600; color:rgba(255,255,255,0.55); letter-spacing:0.06em; text-decoration:none; border:1px solid rgba(255,255,255,0.2); border-radius:9999px; padding:7px 20px; box-shadow:0 0 10px rgba(255,255,255,0.08), 0 0 20px rgba(255,255,255,0.04); transition:color 0.2s, border-color 0.2s, box-shadow 0.2s;" onmouseenter="this.style.color='rgba(255,255,255,0.85)';this.style.borderColor='rgba(255,255,255,0.4)';this.style.boxShadow='0 0 14px rgba(255,255,255,0.15), 0 0 28px rgba(255,255,255,0.07)'" onmouseleave="this.style.color='rgba(255,255,255,0.55)';this.style.borderColor='rgba(255,255,255,0.2)';this.style.boxShadow='0 0 10px rgba(255,255,255,0.08), 0 0 20px rgba(255,255,255,0.04)'">Gear5 App Login</a>
         </div>
       </div>
     </div>
@@ -1007,9 +1007,10 @@
 
       <!-- Meet Sunny AI — magnetize sparkle wrapper -->
       <div id="sunny-magnet" style="position:relative; display:inline-block;">
-        <a id="sunny-cta" href="https://gear5app.com" target="_blank" class="font-extrabold" style="font-size:clamp(44px,6vw,80px); color:white; text-decoration:none; letter-spacing:-2px; line-height:1.05; position:relative; z-index:20; display:inline-flex; align-items:center; gap:16px; transition:opacity 0.2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
-          Meet Sunny AI <span style="font-size:clamp(28px,4vw,52px); font-weight:300; opacity:0.5;">→</span>
+        <a id="sunny-cta" href="https://gear5.ai" target="_blank" class="font-extrabold" style="font-size:clamp(44px,6vw,80px); color:white; text-decoration:none; letter-spacing:-2px; line-height:1.05; position:relative; z-index:20; display:inline-flex; align-items:center; gap:16px; transition:opacity 0.2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+          Meet Sunny <span style="font-size:clamp(28px,4vw,52px); font-weight:300; opacity:0.5;">→</span>
         </a>
+        <p style="font-size:clamp(16px,1.8vw,22px); font-weight:500; color:rgba(255,255,255,0.55); letter-spacing:-0.3px; margin-top:10px; position:relative; z-index:20;">Our Hardest Working Employee — Gear5 AI</p>
         <!-- Magnetize sparkles — subtle, float + attract on hover -->
         <span class="mag-spark" style="position:absolute;top:50%;left:50%;width:2.5px;height:2.5px;border-radius:50%;background:#fff;pointer-events:none;box-shadow:0 0 4px #fff,0 0 8px rgba(160,180,255,0.8);opacity:0.5;transition:opacity 0.35s;"></span>
         <span class="mag-spark" style="position:absolute;top:50%;left:50%;width:3px;height:3px;border-radius:50%;background:#fff;pointer-events:none;box-shadow:0 0 4px #fff,0 0 8px rgba(160,180,255,0.8);opacity:0.45;transition:opacity 0.35s;"></span>
@@ -1044,10 +1045,10 @@
         AI solutions & automations that grow your dealership business on autopilot.
       </p>
 
-      <!-- Powered by Gear5App -->
-      <a href="https://gear5app.com" target="_blank" style="display:inline-flex; align-items:center; gap:8px; margin-top:24px; text-decoration:none; opacity:0.55; transition:opacity 0.2s; position:relative; z-index:10;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.55'">
+      <!-- Powered by Gear5 AI -->
+      <a href="https://gear5.ai" target="_blank" style="display:inline-flex; align-items:center; gap:8px; margin-top:24px; text-decoration:none; opacity:0.55; transition:opacity 0.2s; position:relative; z-index:10;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.55'">
         <span style="font-size:11px; font-weight:600; color:rgba(255,255,255,0.7); letter-spacing:0.5px; text-transform:uppercase; white-space:nowrap;">Powered by</span>
-        <img src="gear5-logo.png" alt="Gear5App" style="height:32px; width:auto; display:block;" />
+        <img src="gear5-logo.png" alt="Gear5 AI" style="height:32px; width:auto; display:block;" />
       </a>
     </div>
   </section>
@@ -1093,8 +1094,8 @@
           <div data-glow></div>
           <div style="position:relative; z-index:1;">
             <div class="w-12 h-12 rounded-2xl flex items-center justify-center mb-7 text-xl" style="background:#1a1a1a; border:1px solid rgba(255,255,255,0.08);">🧠</div>
-            <h3 class="font-bold mb-3" style="font-size:24px; letter-spacing:-0.3px; color:#fff;">Customer Acquisition Infrastructure</h3>
-            <p class="leading-relaxed mb-8" style="font-size:14px; color:#888;"><span class="svc-desktop">We inject Sunny AI directly into your dealership — an always-on AI that responds to every lead instantly, books appointments, and follows up automatically while your team focuses on closing.</span><span class="svc-mobile">Sunny AI plugged into your dealership — responding to every lead 24/7, automatically.</span></p>
+            <h3 class="font-bold mb-3" style="font-size:24px; letter-spacing:-0.3px; color:#fff;">Never Let a Lead Stall.</h3>
+            <p class="leading-relaxed mb-8" style="font-size:14px; color:#888;"><span class="svc-desktop">Sunny catches every lead the moment they reach out and keeps the conversation moving. We get them to gear 5. You take them to the finish line.</span><span class="svc-mobile">Sunny responds instantly and keeps every lead moving. You close the deal.</span></p>
             <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
               <div class="flex items-center gap-3 text-sm font-medium" style="color:#e5e5e5;">
                 <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>AI-Powered Lead Gen
@@ -1103,10 +1104,10 @@
                 <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>Automated Follow-Ups
               </div>
               <div class="flex items-center gap-3 text-sm font-medium" style="color:#e5e5e5;">
-                <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>Conversion Rate Optimization
+                <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>Instant Lead Response
               </div>
               <div class="flex items-center gap-3 text-sm font-medium" style="color:#e5e5e5;">
-                <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>Omnichannel Inbox
+                <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 6px #22c55e88;"></span>Auto Appointment Booking
               </div>
             </div>
           </div>
