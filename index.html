@@ -285,6 +285,27 @@
       65%, 85% { transform: translateZ(0) rotate(270deg); }
       100%     { transform: translateZ(0) rotate(360deg); }
     }
+
+    /* Gear5 AI demo button (matches gear5.ai hero button) */
+    @property --gfa { syntax:'<angle>'; inherits:false; initial-value:0deg; }
+    @keyframes gfSpin { to { --gfa:360deg; } }
+    .g5btn { position:relative; display:inline-flex; align-items:center; gap:14px; max-width:92vw; min-height:74px; padding:11px 30px 11px 12px; border-radius:999px; border:2px solid transparent; text-decoration:none; color:#fff;
+      background:linear-gradient(180deg,#161E2E,#0A0F19) padding-box, conic-gradient(from var(--gfa,0deg),#FF8000,#FFC562 12%,#1677FF 35%,#66A7FF 50%,#1677FF 65%,#FF8000 88%,#FF8000) border-box;
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.08); animation:gfSpin 6s linear infinite; isolation:isolate; -webkit-tap-highlight-color:transparent; transition:transform .25s ease; }
+    .g5btn::after { content:""; position:absolute; inset:-12px; border-radius:inherit; z-index:-1; pointer-events:none; filter:blur(22px); opacity:.45; transition:opacity .25s;
+      background:conic-gradient(from var(--gfa,0deg),#FF8000,#FFC562 12%,#1677FF 35%,#66A7FF 50%,#1677FF 65%,#FF8000 88%,#FF8000); animation:gfSpin 6s linear infinite; }
+    .g5btn:hover { transform:translateY(-2px); } .g5btn:hover::after { opacity:.75; } .g5btn:active { transform:scale(.98); }
+    .g5btn:focus-visible { outline:2px solid #66A7FF; outline-offset:4px; }
+    .g5btn-orb { flex:none; width:50px; height:50px; border-radius:50%; box-shadow:0 0 0 1px rgba(255,180,80,.35), inset 0 0 14px rgba(255,120,0,.25);
+      background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23FFE27A'/%3E%3Cstop offset='.55' stop-color='%23FFB21E'/%3E%3Cstop offset='1' stop-color='%23FF7A00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M14.2 1.5 4.6 13.4h6.1l-1.6 9.1 9.9-12.6h-6.3z' fill='url(%23b)' stroke='%23FFF3C4' stroke-width='.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/26px no-repeat, radial-gradient(circle,rgba(255,140,30,.18),rgba(255,140,30,0) 70%); }
+    .g5btn-tx { display:flex; flex-direction:column; align-items:flex-start; gap:5px; text-align:left; }
+    .g5btn-t { font-size:clamp(16px,4.6vw,20px); font-weight:800; letter-spacing:-.3px; line-height:1.1; white-space:nowrap; }
+    .g5btn-s { display:flex; align-items:center; gap:7px; font-size:clamp(11.5px,3.2vw,13px); font-weight:600; color:rgba(255,255,255,.7); white-space:nowrap; }
+    .g5btn-s i { width:7px; height:7px; border-radius:50%; background:#35D98A; box-shadow:0 0 8px #35D98A; animation:g5blink 1.4s ease-in-out infinite; }
+    @keyframes g5blink { 50% { opacity:.25; } }
+    .g5btn-alt { margin-top:22px; font-size:13px; }
+    .g5btn-alt a { color:rgba(255,255,255,.6); text-decoration:underline; text-underline-offset:3px; transition:color .2s; } .g5btn-alt a:hover { color:#fff; }
+    @media (prefers-reduced-motion:reduce) { .g5btn, .g5btn::after, .g5btn-s i { animation:none; } }
     .cta-btn-link { display:inline-block; text-decoration:none; margin-bottom:20px; -webkit-tap-highlight-color:transparent; }
     .cta-btn-face {
       --spread: 90deg; --shimmer-color: #ffffff; --radius: 9999px; --speed: 3s; --cut: 0.05em; --bg: rgba(0,0,0,1);
@@ -924,19 +945,15 @@
 
     <!-- ═══ BADGE + CTA + CHANNELS ═══ -->
     <div style="text-align:center; margin-top:64px; position:relative; z-index:10; width:100%;">
-      <!-- CTA -->
-      <a href="booking.html" class="cta-btn-link">
-        <button class="cta-btn-face">
-          <div class="shimmer-spark">
-            <div class="shimmer-slide-el">
-              <div class="spin-around-el"></div>
-            </div>
-          </div>
-          Book a Strategy Call
-          <div class="shimmer-highlight"></div>
-          <div class="shimmer-backdrop"></div>
-        </button>
+      <!-- CTA: Gear5 AI demo (same look as gear5.ai) + small agency link -->
+      <a href="https://gear5.ai/#book" class="g5btn">
+        <span class="g5btn-orb" aria-hidden="true"></span>
+        <span class="g5btn-tx">
+          <span class="g5btn-t">Book a Gear5 AI Demo</span>
+          <small class="g5btn-s"><i></i>Built for auto &amp; powersports dealerships</small>
+        </span>
       </a>
+      <p class="g5btn-alt"><a href="booking.html">Need marketing help instead? Book a strategy call</a></p>
 
       <!-- Channel strip -->
       <div style="margin-top:62px;">
